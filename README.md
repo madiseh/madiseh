@@ -12,7 +12,7 @@ I build reliable software for enterprise and product teams, with 13+ years of ex
 
 Vek helps .NET teams build polished web applications with a broad set of reusable components, a flexible design system, and accessible interactions. It supports Blazor Server and WebAssembly and targets .NET 8 through .NET 11.
 
-[Explore the repository](https://github.com/madiseh/Vek) · [Read the documentation](https://vek.com) · [Get it on NuGet](https://www.nuget.org/packages/Vek)
+[Explore the repository](https://github.com/madiseh/Vek) · [Read the documentation](https://vekui.dev) · [Get it on NuGet](https://www.nuget.org/packages/Vek)
 
 ## Experience
 
@@ -28,4 +28,4 @@ English (professional) · German (A1) · Persian (native)
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/amin-sabaghi) · [GitHub](https://github.com/madiseh) · [Email](mailto:madiseh@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/armin-s-madiseh/) · [GitHub](https://github.com/madiseh) · [Email](mailto:madiseh@gmail.com)
