@@ -1,4 +1,4 @@
-# Amin Sabaghi
+# Armin S. Madiseh
 
 **Senior .NET Engineer · Creator of Vek**
 
