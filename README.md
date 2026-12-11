@@ -2,7 +2,7 @@
 
 **Senior .NET Engineer · Creator of Vek**
 
-Vienna, Austria · [LinkedIn](https://www.linkedin.com/in/amin-sabaghi) · [Email](mailto:madiseh@gmail.com)
+Vienna, Austria · [LinkedIn](https://www.linkedin.com/in/armin-s-madiseh/) · [Email](mailto:madiseh@gmail.com)
 
 I build reliable software for enterprise and product teams, with 13+ years of experience across backend and full-stack development.
 
